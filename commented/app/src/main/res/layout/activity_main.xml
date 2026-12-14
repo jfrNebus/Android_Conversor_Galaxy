@@ -387,6 +387,7 @@
         app:layout_constraintBottom_toBottomOf="@id/bottomHorizontalGuideLine"
         app:layout_constraintEnd_toEndOf="@id/seven"
         app:layout_constraintHeight_percent="0.05"
+        app:layout_constraintHorizontal_bias="0.28"
         app:layout_constraintStart_toStartOf="@id/seven"
         app:layout_constraintTop_toBottomOf="@id/seven"
         app:layout_constraintWidth_percent="0.12"
